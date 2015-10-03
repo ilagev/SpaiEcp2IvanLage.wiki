@@ -2,4 +2,4 @@ Una fracción es menor que otra cuando el resultado de dividir numerador entre d
 
 El método debe llamarse **isLowerThan(fraction)**, siendo el parámetro de tipo _Fraction_.
 
-La rama correspondiente debe llamarse Feature#3.
+La rama correspondiente debe llamarse **Feature#3**.
