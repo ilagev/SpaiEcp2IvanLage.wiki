@@ -2,4 +2,4 @@ La multiplicación de dos fracciones consiste es multiplicar sus dos respectivos
 
 El método debe llamarse **multiply(fraction)**, recibiendo como parámetro un objeto de tipo _Fraction_.
 
-La rama de esta mejora debe llamarse Feature#2.
+La rama de esta mejora debe llamarse **Feature#2**.
