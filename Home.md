@@ -1,4 +1,13 @@
-Hola a todos. A continuación se recogen las mejoras de este proyecto:
+Hola a todos. A continuación se recogen las mejoras de este proyecto.
+
+Organización:
+
+1. Crear rama por cada mejora a partir de `develop` con el nombre indicado en la página de cada feature (ej. Feature#999)
+2. Implementar cambios en esa rama con los nombres de los métodos indicados
+3. Crear tests JUnit. El nombre se deja a libre elección
+4. Si pasa los test, mergear la rama en `develop`
+5. Push to Upstream
+6. Cerrar issue :)
 
 ## Fracción
 
@@ -8,15 +17,15 @@ Hola a todos. A continuación se recogen las mejoras de este proyecto:
 
 ## Point
 
-* Feature#4 > Modificar coordenadas
-* Feature#5 > Está en diagonal principal
+* Feature#4 > [Modificar coordenadas](https://github.com/ilagev/SpaiEcp2IvanLage/wiki/F%234---Modificar-coordenadas)
+* Feature#5 > [Está en diagonal principal](https://github.com/ilagev/SpaiEcp2IvanLage/wiki/F%235---Est%C3%A1-en-diagonal-principal)
 
 ## User
 
-* Feature#6 > Es tocayo
-* Feature#7 > Añadir edad
+* Feature#6 > [Es tocayo](https://github.com/ilagev/SpaiEcp2IvanLage/wiki/F%236---Es-tocayo)
+* Feature#7 > [Añadir edad](https://github.com/ilagev/SpaiEcp2IvanLage/wiki/F%237---A%C3%B1adir-edad)
 
 ## DecimalCollection
 
-* Feature#8 > Multiplicar
-* Feature#9 > Existe número
+* Feature#8 > [Multiplicar](https://github.com/ilagev/SpaiEcp2IvanLage/wiki/F%238---Multiplicar)
+* Feature#9 > [Existe número](https://github.com/ilagev/SpaiEcp2IvanLage/wiki/F%239---Existe-n%C3%BAmero)
