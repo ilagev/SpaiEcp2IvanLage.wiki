@@ -1,3 +1,3 @@
-Se debe añadir un nuevo atributo **edad** de tipo _int_ con sus métodos get y set.
+Se debe añadir un nuevo atributo `age` de tipo `int` con sus métodos `get()` y `set(age)`.
 
 La rama debe llamarse **Feature#7**.
