@@ -2,12 +2,13 @@ Hola a todos. A continuación se recogen las mejoras de este proyecto.
 
 Organización:
 
-1. Crear rama por cada mejora a partir de `develop` con el nombre indicado en la página de cada feature (ej. Feature#999)
+1. Crear rama por cada mejora a partir de `develop` con el nombre indicado en la página de cada feature (ej. `Feature#999`)
 2. Implementar cambios en esa rama con los nombres de los métodos indicados
-3. Crear tests JUnit. El nombre se deja a libre elección
-4. Si pasa los test, mergear la rama en `develop`
-5. Push to Upstream
-6. Cerrar issue :)
+3. Crear tests JUnit y ejecutarlos. El nombre se deja a libre elección
+4. Commit solo de la clase que implementa la mejora. Mensaje se deja a libre elección (que sea explicativo ;)
+5. Commit de la clase de test. Mensaje igual que antes
+6. Push to Upstream
+7. Cerrar ticket :)
 
 ## Fracción
 
