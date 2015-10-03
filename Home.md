@@ -7,8 +7,9 @@ Organización:
 3. Crear tests JUnit y ejecutarlos. El nombre se deja a libre elección
 4. Commit solo de la clase que implementa la mejora. Mensaje se deja a libre elección (que sea explicativo ;)
 5. Commit de la clase de test. Mensaje igual que antes
-6. Push to Upstream
-7. Cerrar ticket :)
+6. Checkout en `develop` y merge de la rama creada en `develop`
+7. Push to Upstream
+8. Cerrar ticket :)
 
 ## Fracción
 
