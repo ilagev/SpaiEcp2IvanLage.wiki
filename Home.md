@@ -1,5 +1,7 @@
 Hola a todos. A continuación se recogen las mejoras de este proyecto.
 
+**ACTUALIZACIÓN 04/10: ¡¡ANTES DE REALIZAR MEJORAS, HACER FETCH FROM UPSTREAM!!**
+
 Organización:
 
 1. Crear rama por cada mejora a partir de `develop` con el nombre indicado en la página de cada feature (ej. `Feature#999`)
